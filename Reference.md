@@ -1,10 +1,6 @@
 **Phoenixd**
 ===========
 
-
-A new protocol and server/client implementation to optimize p2p file sharing in a small scale network.
-
-
 Features
 --------
 - [Time-persistent file list](#Time-persistent file list) : All shared files and folders will be aggregated into one single file list
