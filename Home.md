@@ -1,14 +1,10 @@
 **Phoenixd**
-===========
-
+============
 
 A new protocol and server/client implementation to optimize p2p file sharing in a small scale network.
 
+## Understanding the project
 
+- [Reference guide](https://github.com/m1ch3lcl/phoenixd/wiki/Reference)
 
-Features
-----------
-
-- Sharing "in the cloud" : files are aggregated into a time-persistent multimedia library allowing video and audio streaming
-
-- Optimized sharing : chunks of data are distributed among the peers to improve the availability of the most wanted files
+- [Specifications du protocole](https://github.com/m1ch3lcl/phoenixd/wiki/Specifications)
