@@ -7,4 +7,4 @@ A new protocol and server/client implementation to optimize p2p file sharing in 
 
 - [Reference guide](https://github.com/m1ch3lcl/phoenixd/wiki/Reference)
 
-- [Specifications du protocole](https://github.com/m1ch3lcl/phoenixd/wiki/Specifications)
+- [Protocol specifications](https://github.com/m1ch3lcl/phoenixd/wiki/Specifications)
